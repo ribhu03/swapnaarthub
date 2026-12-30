@@ -1,0 +1,8 @@
+# Development robots.txt – blocks all crawlers on dev/staging
+# In production, WordPress generates /robots.txt dynamically via RankMath/Yoast
+
+User-agent: *
+Disallow: /
+
+# Prevent indexing dev/staging environments
+X-Robots-Tag: noindex, nofollow

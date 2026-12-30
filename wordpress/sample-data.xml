@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Swapna Art Hub – Sample Data
+  Import via: WordPress Admin → Tools → Import → WordPress Importer
+  Or via WP-CLI: wp import /scripts/sample-data.xml --authors=skip --allow-root
+
+  This creates sample artwork products to demonstrate the site layout.
+  Replace with real artwork before launch.
+-->
+<!-- wxr_version: 1.2 -->
+<rss version="2.0"
+    xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+    <title>Swapna Art Hub</title>
+    <link>http://localhost</link>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>http://localhost</wp:base_site_url>
+    <wp:base_blog_url>http://localhost</wp:base_blog_url>
+
+    <wp:author>
+        <wp:author_id>1</wp:author_id>
+        <wp:author_login>admin</wp:author_login>
+        <wp:author_email>admin@swapnaarthub.com</wp:author_email>
+        <wp:author_display_name>Swapna</wp:author_display_name>
+    </wp:author>
+
+    <!-- Sample Artwork 1 -->
+    <item>
+        <title>Lotus Mandala in Gold</title>
+        <link>http://localhost/artwork/lotus-mandala-in-gold/</link>
+        <pubDate>Tue, 01 Jan 2025 10:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <content:encoded><![CDATA[A stunning 8-pointed lotus mandala rendered in rich gold and ivory tones. Each petal is hand-drawn with meticulous detail, creating a meditative and harmonious composition.
+
+This piece was created using fine-liner pens and gold ink on cold-pressed watercolour paper. The geometric precision is balanced with organic, flowing lines that give the mandala its characteristic warmth and depth.]]></content:encoded>
+        <excerpt:encoded><![CDATA[A stunning 8-pointed lotus mandala in gold and ivory. Hand-drawn with fine-liner pens and gold ink on cold-pressed watercolour paper.]]></excerpt:encoded>
+        <wp:post_type>product</wp:post_type>
+        <wp:status>publish</wp:status>
+        <wp:post_name>lotus-mandala-in-gold</wp:post_name>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>280.00</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>1</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_medium</wp:meta_key>
+            <wp:meta_value>Fine-liner pen &amp; gold ink on watercolour paper</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_dimensions</wp:meta_key>
+            <wp:meta_value>30cm × 30cm</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_year</wp:meta_key>
+            <wp:meta_value>2024</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <category domain="product_cat" nicename="artwork"><![CDATA[Artwork]]></category>
+        <category domain="product_cat" nicename="lotus-mandalas"><![CDATA[Lotus Mandalas]]></category>
+    </item>
+
+    <!-- Sample Artwork 2 (sold) -->
+    <item>
+        <title>Sacred Geometry – Blue Cosmos</title>
+        <link>http://localhost/artwork/sacred-geometry-blue-cosmos/</link>
+        <pubDate>Mon, 15 Jan 2025 10:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <content:encoded><![CDATA[An intricate sacred geometry mandala inspired by the cosmos. Deep blues and silvers evoke the night sky, while the geometric precision reflects the mathematical beauty found in nature.
+
+Created using watercolour inks and silver metallic pens. The layered transparency of the inks creates a sense of depth and movement.]]></content:encoded>
+        <excerpt:encoded><![CDATA[Sacred geometry mandala in deep blues and silver, inspired by the cosmos. Watercolour inks and silver metallic pens.]]></excerpt:encoded>
+        <wp:post_type>product</wp:post_type>
+        <wp:status>publish</wp:status>
+        <wp:post_name>sacred-geometry-blue-cosmos</wp:post_name>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>350.00</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>0</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>outofstock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_is_sold_offline</wp:meta_key>
+            <wp:meta_value>1</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_sold_date</wp:meta_key>
+            <wp:meta_value>2025-02-10</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_medium</wp:meta_key>
+            <wp:meta_value>Watercolour inks &amp; silver metallic pens on watercolour paper</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_dimensions</wp:meta_key>
+            <wp:meta_value>40cm × 40cm</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_year</wp:meta_key>
+            <wp:meta_value>2024</wp:meta_value>
+        </wp:postmeta>
+        <category domain="product_cat" nicename="artwork"><![CDATA[Artwork]]></category>
+        <category domain="product_cat" nicename="sacred-geometry"><![CDATA[Sacred Geometry]]></category>
+    </item>
+
+    <!-- Sample Artwork 3 -->
+    <item>
+        <title>Sunrise Mandala – Terracotta &amp; Gold</title>
+        <link>http://localhost/artwork/sunrise-mandala-terracotta-gold/</link>
+        <pubDate>Fri, 01 Feb 2025 10:00:00 +0000</pubDate>
+        <dc:creator>admin</dc:creator>
+        <content:encoded><![CDATA[A warm and earthy mandala inspired by a desert sunrise. Terracotta, burnt orange, and gold tones create a sense of warmth and grounding energy. The circular composition radiates outward in concentric rings of intricate pattern.
+
+This piece is created on textured watercolour paper using a combination of acrylic paint, fine-liner pens, and gold leaf details.]]></content:encoded>
+        <excerpt:encoded><![CDATA[Warm desert sunrise mandala in terracotta, orange, and gold. Acrylic paint, fine-liner pens, and gold leaf on textured watercolour paper.]]></excerpt:encoded>
+        <wp:post_type>product</wp:post_type>
+        <wp:status>publish</wp:status>
+        <wp:post_name>sunrise-mandala-terracotta-gold</wp:post_name>
+        <wp:postmeta>
+            <wp:meta_key>_regular_price</wp:meta_key>
+            <wp:meta_value>420.00</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock</wp:meta_key>
+            <wp:meta_value>1</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_stock_status</wp:meta_key>
+            <wp:meta_value>instock</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_manage_stock</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_medium</wp:meta_key>
+            <wp:meta_value>Acrylic, fine-liner &amp; gold leaf on watercolour paper</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_dimensions</wp:meta_key>
+            <wp:meta_value>45cm × 45cm</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_year</wp:meta_key>
+            <wp:meta_value>2025</wp:meta_value>
+        </wp:postmeta>
+        <wp:postmeta>
+            <wp:meta_key>_sah_featured</wp:meta_key>
+            <wp:meta_value>yes</wp:meta_value>
+        </wp:postmeta>
+        <category domain="product_cat" nicename="artwork"><![CDATA[Artwork]]></category>
+        <category domain="product_cat" nicename="colour-mandalas"><![CDATA[Colour Mandalas]]></category>
+    </item>
+
+</channel>
+</rss>

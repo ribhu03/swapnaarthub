@@ -1,0 +1,28 @@
+/*
+ * Swapna Art Hub – Block editor styles
+ * Mirrors the front-end typography so the editor matches the live site.
+ */
+
+:root {
+  --sah-font-heading: 'Cormorant Garant', Georgia, serif;
+  --sah-font-body: 'Inter', system-ui, sans-serif;
+  --sah-accent: #C8A26A;
+  --sah-text: #1A1A1A;
+  --sah-text-muted: #6B6B6B;
+}
+
+body {
+  font-family: var(--sah-font-body);
+  color: var(--sah-text);
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sah-font-heading);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+a { color: var(--sah-accent); }
+
+p { margin-bottom: 1em; }

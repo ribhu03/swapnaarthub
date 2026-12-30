@@ -1,0 +1,82 @@
+# Environment & secrets
+.env
+.env.local
+.env.production
+*.env
+
+# WordPress uploads & generated files
+wordpress/wp-content/uploads/
+wordpress/wp-content/upgrade/
+wordpress/wp-content/cache/
+wordpress/wp-content/wflogs/
+wordpress/wp-content/wp-rocket-config/
+wordpress/wp-content/advanced-cache.php
+wordpress/wp-content/object-cache.php
+wordpress/wp-content/db.php
+
+# WordPress core (managed by Docker image)
+wordpress/wp-admin/
+wordpress/wp-includes/
+wordpress/wp-*.php
+wordpress/index.php
+wordpress/license.txt
+wordpress/readme.html
+wordpress/xmlrpc.php
+wordpress/wp-config.php
+
+# Third-party plugins (not custom)
+wordpress/wp-content/plugins/woocommerce/
+wordpress/wp-content/plugins/woocommerce-*/
+wordpress/wp-content/plugins/stripe*/
+wordpress/wp-content/plugins/wp-mail-smtp/
+wordpress/wp-content/plugins/wp-super-cache/
+wordpress/wp-content/plugins/wordfence/
+wordpress/wp-content/plugins/redirection/
+wordpress/wp-content/plugins/rankmath*/
+wordpress/wp-content/plugins/yoast*/
+
+# Third-party themes
+wordpress/wp-content/themes/twenty*/
+
+# SSL certificates (use .env or mount externally)
+nginx/ssl/
+certbot/
+
+# Docker volumes
+mysql-data/
+redis-data/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node (if using build tools locally)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# Logs
+*.log
+logs/
+
+# Backups
+backups/
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+
+# PHP
+vendor/
+composer.lock

@@ -1,0 +1,74 @@
+version: "3.9"
+
+# ============================================================
+# Swapna Art Hub – Production Compose Override
+# ============================================================
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# This file overrides development settings for production:
+#  - Removes dev port exposures
+#  - Adds HTTPS with Certbot / Let's Encrypt
+#  - Tunes PHP-FPM and MySQL for production
+#  - Adds log rotation
+#  - Replaces dev nginx config with prod (SSL) config
+
+services:
+
+  mysql:
+    # Remove direct port exposure in production
+    ports: []
+    deploy:
+      resources:
+        limits:
+          memory: 1g
+
+  redis:
+    deploy:
+      resources:
+        limits:
+          memory: 256m
+
+  wordpress:
+    environment:
+      WORDPRESS_DEBUG: "false"
+      WORDPRESS_DEBUG_LOG: "false"
+      WP_ENV: production
+      PHP_MEMORY_LIMIT: 256M
+    deploy:
+      resources:
+        limits:
+          memory: 512m
+
+  nginx:
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/conf.d/default-prod.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - wordpress_data:/var/www/html:ro
+      - wp_uploads:/var/www/html/wp-content/uploads:ro
+      - nginx_logs:/var/log/nginx
+      - certbot_webroot:/var/www/certbot:ro
+      - certbot_certs:/etc/letsencrypt:ro
+
+  # ----------------------------------------------------------
+  # Certbot – Let's Encrypt TLS certificate management
+  # ----------------------------------------------------------
+  certbot:
+    image: certbot/certbot:v3.0.1
+    container_name: sah_certbot
+    volumes:
+      - certbot_certs:/etc/letsencrypt
+      - certbot_webroot:/var/www/certbot
+    # Run certificate renewal; Nginx will reload automatically via cron
+    entrypoint: /bin/sh -c 'trap exit TERM; while :; do certbot renew; sleep 12h & wait $${!}; done;'
+    networks:
+      - external
+
+volumes:
+  certbot_certs:
+    driver: local
+  certbot_webroot:
+    driver: local

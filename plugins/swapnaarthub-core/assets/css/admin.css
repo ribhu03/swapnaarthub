@@ -1,0 +1,442 @@
+/* ==========================================================================
+   Swapna Art Hub – Admin Styles
+   ========================================================================== */
+
+/* Base wrap */
+.sah-artwork-wrap {
+	max-width: 1200px;
+}
+
+.sah-artwork-wrap h1.wp-heading-inline {
+	margin-right: 8px;
+}
+
+/* ==========================================================================
+   Form layout
+   ========================================================================== */
+
+.sah-form-layout {
+	display: flex;
+	gap: 24px;
+	margin-top: 20px;
+	align-items: flex-start;
+}
+
+.sah-form-main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.sah-form-sidebar {
+	flex: 0 0 280px;
+	width: 280px;
+}
+
+.sah-form-section {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0,0,0,.04);
+	border-radius: 4px;
+	padding: 20px;
+	margin-bottom: 20px;
+}
+
+.sah-section-title {
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+	margin: 0 0 16px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.sah-form-row {
+	margin-bottom: 16px;
+}
+
+.sah-form-row:last-child {
+	margin-bottom: 0;
+}
+
+.sah-form-row label {
+	display: block;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 5px;
+	color: #1d2327;
+}
+
+.sah-form-row .required {
+	color: #d63638;
+}
+
+.sah-form-row--inline {
+	display: flex;
+	gap: 16px;
+}
+
+.sah-form-row--inline .sah-form-col {
+	flex: 1 1 0;
+	min-width: 0;
+}
+
+.sah-form-row--inline label {
+	display: block;
+}
+
+/* Inputs */
+.sah-input-full {
+	width: 100%;
+}
+
+.sah-input-price {
+	width: 120px;
+}
+
+.sah-input-qty {
+	width: 80px;
+}
+
+input[type="text"].sah-input-full,
+input[type="url"].sah-input-full,
+input[type="email"].sah-input-full,
+textarea.sah-input-full {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.sah-form-row select[multiple] {
+	width: 100%;
+	min-height: 80px;
+}
+
+/* Checkbox */
+.sah-checkbox-label {
+	display: flex !important;
+	align-items: center;
+	gap: 8px;
+	cursor: pointer;
+	font-weight: normal !important;
+}
+
+.sah-checkbox-label input[type="checkbox"] {
+	margin: 0;
+}
+
+/* Publishing sidebar section */
+.sah-form-section--publish .sah-form-actions {
+	margin-top: 16px;
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.sah-save-btn {
+	min-width: 120px;
+}
+
+/* ==========================================================================
+   Media uploader
+   ========================================================================== */
+
+.sah-image-uploader {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.sah-image-uploader img {
+	max-width: 80px;
+	max-height: 80px;
+	border: 2px solid #c3c4c7;
+	border-radius: 3px;
+	object-fit: cover;
+}
+
+.sah-gallery-uploader {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 10px;
+	min-height: 60px;
+	padding: 8px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 3px;
+}
+
+.sah-gallery-thumb {
+	position: relative;
+	display: inline-block;
+}
+
+.sah-gallery-thumb img {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+	border-radius: 3px;
+	border: 1px solid #c3c4c7;
+	display: block;
+}
+
+.sah-remove-gallery-image {
+	position: absolute;
+	top: -6px;
+	right: -6px;
+	background: #d63638;
+	color: #fff;
+	border: none;
+	border-radius: 50%;
+	width: 18px;
+	height: 18px;
+	line-height: 16px;
+	text-align: center;
+	font-size: 11px;
+	cursor: pointer;
+	padding: 0;
+}
+
+.sah-remove-gallery-image:hover {
+	background: #b32d2e;
+}
+
+/* Video preview */
+.sah-video-preview {
+	margin-top: 8px;
+}
+
+.sah-video-preview img {
+	max-width: 160px;
+	border-radius: 3px;
+	border: 1px solid #c3c4c7;
+}
+
+/* ==========================================================================
+   List table
+   ========================================================================== */
+
+.wp-list-table .column-thumbnail {
+	width: 70px;
+}
+
+.wp-list-table .column-price {
+	width: 100px;
+}
+
+.wp-list-table .column-quantity {
+	width: 90px;
+}
+
+.wp-list-table .column-status {
+	width: 100px;
+}
+
+.wp-list-table .column-availability {
+	width: 100px;
+}
+
+.wp-list-table .column-actions {
+	width: 220px;
+}
+
+.sah-list-thumb {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+	border-radius: 3px;
+	border: 1px solid #dcdcde;
+	display: block;
+}
+
+.sah-no-thumb {
+	display: block;
+	width: 60px;
+	height: 60px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 3px;
+	line-height: 60px;
+	text-align: center;
+	color: #c3c4c7;
+	font-size: 20px;
+}
+
+/* ==========================================================================
+   Status badges
+   ========================================================================== */
+
+.sah-status-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 20px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+}
+
+.sah-status-available,
+.sah-status-badge.sah-status-available {
+	color: #2E7D32;
+	background: #E8F5E9;
+	border: 1px solid #A5D6A7;
+}
+
+.sah-status-sold,
+.sah-status-badge.sah-status-sold {
+	background: #1A1A1A;
+	color: #fff;
+	border: 1px solid #1A1A1A;
+}
+
+.sah-status-badge.sah-status-published {
+	color: #0a7a0a;
+	background: #edfaed;
+	border: 1px solid #b3d9b3;
+}
+
+.sah-status-badge.sah-status-draft {
+	color: #666;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+}
+
+/* ==========================================================================
+   Action buttons
+   ========================================================================== */
+
+.sah-btn-sold {
+	background: #1A1A1A;
+	color: #fff;
+	padding: 4px 12px;
+	border: 1px solid #1A1A1A;
+	cursor: pointer;
+	font-size: 12px;
+	border-radius: 3px;
+	transition: background 0.15s;
+}
+
+.sah-btn-sold:hover,
+.sah-btn-sold:focus {
+	background: #333;
+	color: #fff;
+	border-color: #333;
+}
+
+.sah-btn-restore {
+	background: #2E7D32;
+	color: #fff;
+	padding: 4px 12px;
+	border: 1px solid #2E7D32;
+	cursor: pointer;
+	font-size: 12px;
+	border-radius: 3px;
+	transition: background 0.15s;
+}
+
+.sah-btn-restore:hover,
+.sah-btn-restore:focus {
+	background: #1b5e20;
+	color: #fff;
+	border-color: #1b5e20;
+}
+
+.sah-row-actions-wrap {
+	display: flex;
+	gap: 4px;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+/* Inline stock edit */
+.sah-edit-stock {
+	color: #2271b1;
+	text-decoration: none;
+	font-size: 12px;
+	margin-left: 4px;
+}
+
+.sah-edit-stock:hover {
+	color: #135e96;
+}
+
+/* ==========================================================================
+   Loading spinner / AJAX states
+   ========================================================================== */
+
+.sah-loading {
+	display: inline-block;
+	position: relative;
+	padding-left: 24px;
+}
+
+.sah-loading::before {
+	content: '';
+	display: block;
+	width: 14px;
+	height: 14px;
+	border: 2px solid #c3c4c7;
+	border-top-color: #2271b1;
+	border-radius: 50%;
+	animation: sah-spin 0.6s linear infinite;
+	position: absolute;
+	left: 0;
+	top: 50%;
+	margin-top: -7px;
+}
+
+@keyframes sah-spin {
+	to { transform: rotate(360deg); }
+}
+
+/* Success / error notices */
+.sah-inline-notice {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 3px;
+	font-size: 12px;
+	margin-left: 8px;
+}
+
+.sah-inline-notice--success {
+	background: #edfaed;
+	color: #0a7a0a;
+	border: 1px solid #b3d9b3;
+}
+
+.sah-inline-notice--error {
+	background: #fce8e8;
+	color: #d63638;
+	border: 1px solid #f5a3a4;
+}
+
+/* ==========================================================================
+   Responsive adjustments
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+	.sah-form-layout {
+		flex-direction: column;
+	}
+
+	.sah-form-sidebar {
+		flex: 0 0 auto;
+		width: 100%;
+	}
+
+	.wp-list-table .column-actions {
+		width: auto;
+	}
+}
+
+@media (max-width: 782px) {
+	.sah-form-row--inline {
+		flex-direction: column;
+		gap: 0;
+	}
+
+	.sah-row-actions-wrap {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
